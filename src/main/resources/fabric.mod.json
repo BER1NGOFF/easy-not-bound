@@ -1,0 +1,36 @@
+{
+	"schemaVersion": 1,
+	"id": "easy_not_bound",
+	"version": "${version}",
+	"name": "Easy Not Bound",
+	"description": "Reserve a key for this mod. If you assign that same key to any other action in Key Binds, that action shows \"Not Bound\" instead.",
+	"authors": [
+		"Easy Not Bound"
+	],
+	"license": "MIT",
+	"icon": "assets/easy_not_bound/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.easynotbound.EasyNotBoundClient"
+		],
+		"modmenu": [
+			"com.easynotbound.ModMenuIntegration"
+		]
+	},
+	"mixins": [
+		{
+			"config": "easy_not_bound.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}

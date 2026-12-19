@@ -1,0 +1,9 @@
+{
+	"key.category.easy_not_bound.main": "Easy Not Bound",
+	"key.easy_not_bound.reserved": "Reserved Key",
+	"easy_not_bound.config.title": "Easy Not Bound",
+	"easy_not_bound.config.enabled": "Easy Not Bound: %s",
+	"easy_not_bound.config.key": "Reserved key: %s",
+	"easy_not_bound.config.hint": "Change the key in Options > Controls > Key Binds",
+	"modmenu.descriptionTranslation.easy_not_bound": "Reserve a key for this mod. If you assign that same key to any other action in Key Binds, that action shows \"Not Bound\" instead."
+}
